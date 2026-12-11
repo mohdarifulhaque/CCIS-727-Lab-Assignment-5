@@ -1,0 +1,9 @@
+torch>=2.2
+torchvision>=0.17
+torchinfo>=1.8
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+jupyter>=1.0
+reportlab>=4.0   # only for build_report.py
+pillow>=10.0
